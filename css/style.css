@@ -1,0 +1,20 @@
+body{
+  text-align:center;
+}
+
+h3{
+  margin: 12px;
+  font-size: 35px;
+}
+
+#display{
+  font-size: 60px;
+  padding: 13px;
+  margin: 20px;
+}
+
+button{
+  margin: 12px;
+  padding: 12px;
+  font-size: 30px;
+}
